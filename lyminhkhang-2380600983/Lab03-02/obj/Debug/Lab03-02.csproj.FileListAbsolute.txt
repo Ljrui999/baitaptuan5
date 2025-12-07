@@ -1,0 +1,10 @@
+D:\lyminhkhang-2380600983\Lab03-02\bin\Debug\Lab03-02.exe.config
+D:\lyminhkhang-2380600983\Lab03-02\bin\Debug\Lab03-02.exe
+D:\lyminhkhang-2380600983\Lab03-02\bin\Debug\Lab03-02.pdb
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03-02.csproj.AssemblyReference.cache
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03_02.Form1.resources
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03_02.Properties.Resources.resources
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03-02.csproj.GenerateResource.cache
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03-02.csproj.CoreCompileInputs.cache
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03-02.exe
+D:\lyminhkhang-2380600983\Lab03-02\obj\Debug\Lab03-02.pdb
